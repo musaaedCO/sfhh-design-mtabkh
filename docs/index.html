@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>دليل تصميم المطابخ: المعايير الهندسية والوظيفية</title>
+  <meta name="description" content="تعتبر صفحة تصميم المطابخ المرجع الفني الأساسي لتخطيط وتنسيق المساحات الوظيفية، حيث تدمج بين التوزيع الهندسي المريح، اختيار المواد المقاومة للعوامل البيئية، وت" />
+  <link rel="canonical" href="https://musaaedco.github.io/sfhh-design-mtabkh/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="دليل تصميم المطابخ: المعايير الهندسية والوظيفية" />
+  <meta property="og:description" content="تعتبر صفحة تصميم المطابخ المرجع الفني الأساسي لتخطيط وتنسيق المساحات الوظيفية، حيث تدمج بين التوزيع الهندسي المريح، اختيار المواد المقاومة للعوامل البيئية، وت" />
+  <meta property="og:url" content="https://musaaedco.github.io/sfhh-design-mtabkh/" />
+  <meta name="robots" content="index, follow" />
+  <style>
+    :root {
+      --accent: #0F766E;
+      --accent-soft: #F0FDFA;
+      --border: #CCFBF1;
+      --bg: #F8FAFC;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Cairo", "Tajawal", "Segoe UI", Tahoma, sans-serif;
+      background: var(--bg);
+      color: #0F172A;
+      line-height: 1.75;
+    }
+    header.hero {
+      background: linear-gradient(135deg, #0F172A 0%, #134E4A 100%);
+      color: #FFFFFF;
+      padding: 48px 20px 44px;
+    }
+    .container { max-width: 960px; margin: 0 auto; }
+    .brand-row {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 12px; font-size: 13px; opacity: 0.9; margin-bottom: 20px;
+    }
+    .brand-row a { color: #E2E8F0; text-decoration: none; }
+    .brand-row a:hover { text-decoration: underline; }
+    h1 { margin: 0 0 12px; font-size: clamp(1.7rem, 3.2vw, 2.4rem); line-height: 1.3; }
+    .lead { margin: 0; font-size: 1.02rem; color: #E2E8F0; max-width: 72ch; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 11px 20px; border-radius: 8px; font-weight: 600; font-size: 14px;
+      text-decoration: none; transition: opacity .15s ease;
+    }
+    .btn:hover { opacity: 0.92; }
+    .btn-primary { background: #FFFFFF; color: #0F172A; }
+    .btn-wa { background: #16A34A; color: #FFFFFF; }
+    .btn-call { background: rgba(255,255,255,0.14); color: #FFFFFF; border: 1px solid rgba(255,255,255,0.35); }
+    main { padding: 32px 20px 64px; }
+    .layout { display: grid; grid-template-columns: 1fr; gap: 24px; }
+    @media (min-width: 860px) {
+      .layout { grid-template-columns: 1fr 260px; align-items: start; }
+    }
+    article.card {
+      background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; padding: 28px;
+    }
+    article h2 {
+      margin-top: 28px; margin-bottom: 10px; font-size: 1.35rem; color: #0F172A;
+      border-bottom: 1px solid #F1F5F9; padding-bottom: 6px;
+    }
+    article h2:first-child { margin-top: 0; }
+    article h3 { margin-top: 20px; margin-bottom: 8px; font-size: 1.08rem; color: #1E293B; }
+    article p { margin: 0 0 14px; color: #334155; }
+    article ul { padding-inline-start: 22px; margin: 0 0 16px; color: #334155; }
+    article li { margin-bottom: 6px; }
+    article a { color: var(--accent); font-weight: 500; }
+    article blockquote {
+      margin: 16px 0; padding: 12px 16px; background: var(--accent-soft);
+      border-inline-start: 4px solid var(--accent); border-radius: 6px; color: #1E293B;
+    }
+    article pre {
+      background: #0F172A; color: #F8FAFC; padding: 14px; border-radius: 8px;
+      overflow-x: auto; direction: ltr; text-align: left; font-size: 13px;
+    }
+    .table-wrap { overflow-x: auto; margin: 18px 0; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { border: 1px solid #E2E8F0; padding: 10px 12px; text-align: start; }
+    th { background: #F8FAFC; font-weight: 600; color: #0F172A; }
+    aside.sidebar { display: flex; flex-direction: column; gap: 16px; }
+    .side-box {
+      background: #FFFFFF; border: 1px solid var(--border); border-radius: 12px; padding: 18px;
+    }
+    .toc-title { font-weight: 700; font-size: 14px; margin-bottom: 10px; color: #0F172A; }
+    .toc ul { margin: 0; padding-inline-start: 18px; font-size: 13px; color: #475569; }
+    .toc li { margin-bottom: 6px; }
+    .hub-links a {
+      display: block; padding: 8px 10px; margin-top: 6px; border-radius: 6px;
+      background: #F8FAFC; border: 1px solid #E2E8F0; color: #0F172A;
+      text-decoration: none; font-size: 13px; font-weight: 500;
+    }
+    .hub-links a:hover { border-color: var(--accent); color: var(--accent); }
+    footer {
+      border-top: 1px solid #E2E8F0; padding: 24px 20px; text-align: center;
+      font-size: 13px; color: #64748B; background: #FFFFFF;
+    }
+    .floating-wa {
+      position: fixed; bottom: 20px; left: 20px;
+      background: #16A34A; color: #FFFFFF; padding: 12px 18px; border-radius: 999px;
+      font-weight: 600; font-size: 14px; text-decoration: none;
+      box-shadow: 0 8px 24px rgba(22, 163, 74, 0.35); z-index: 50;
+    }
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Service","name":"مساعد","description":"تعتبر صفحة تصميم المطابخ المرجع الفني الأساسي لتخطيط وتنسيق المساحات الوظيفية، حيث تدمج بين التوزيع الهندسي المريح، اختيار المواد المقاومة للعوامل البيئية، وت","url":"https://musaaed.com/ae/kitchen-design-installation/","sameAs":["https://github.com/musaaedCO/sfhh-design-mtabkh","https://github-wiki-see.page/m/musaaedCO/msaad/wiki/sfhh-design-mtabkh","https://musaaed.com/ae/kitchen-design-installation/"]},{"@type":"Article","headline":"دليل تصميم المطابخ: المعايير الهندسية والوظيفية","description":"تعتبر صفحة تصميم المطابخ المرجع الفني الأساسي لتخطيط وتنسيق المساحات الوظيفية، حيث تدمج بين التوزيع الهندسي المريح، اختيار المواد المقاومة للعوامل البيئية، وت","inLanguage":"ar","mainEntityOfPage":"https://musaaedco.github.io/sfhh-design-mtabkh/","author":{"@type":"Organization","name":"مساعد"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"ما هو العرض المثالي للممرات داخل المطبخ؟","acceptedAnswer":{"@type":"Answer","text":"العرض المثالي للممرات داخل المطبخ يتراوح بين 100 إلى 120 سنتيمتراً لضمان حرية الحركة لشخص واحد أو شخصين في آن واحد. يقلل هذا العرض من احتمالية التصادم أثناء العمل ويسمح بفتح أبواب الخزائن والأجهزة المنزلية (مثل غسالة الأطباق أو الفرن) دون إعاقة مسار الحركة الرئيسي."}},{"@type":"Question","name":"كيف يمكن اختيار نوع أسطح العمل المناسبة؟","acceptedAnswer":{"@type":"Answer","text":"تُختار أسطح العمل بناءً على وتيرة الاستخدام والميزانية؛ فالكوارتز يعد الخيار الأكثر توازناً لقدرته العالية على مقاومة البقع والخدوش والحرارة. تتطلب الأسطح الطبيعية مثل الرخام صيانة دورية لمنع امتصاص السوائل، بينما توفر الأسطح الصناعية خيارات ألوان متنوعة ومقاومة ممتازة للعوامل الكيميائية اليومية."}},{"@type":"Question","name":"هل يؤثر نظام الإضاءة على كفاءة المطبخ؟","acceptedAnswer":{"@type":"Answer","text":"تؤثر الإضاءة بشكل مباشر على كفاءة المطبخ من خلال إزالة الظلال المزعجة في مناطق العمل. يفضل الاعتماد على إضاءة موجهة (Task Lighting) أسفل الوحدات العلوية، بالإضافة إلى إضاءة عامة سقفية موزعة بانتظام لضمان تغطية كاملة للمساحات، مما يعزز السلامة عند التعامل مع الأدوات الحادة أو الأجهزة الساخنة."}},{"@type":"Question","name":"متى يجب اللجوء إلى تصميم المطبخ المفتوح؟","acceptedAnswer":{"@type":"Answer","text":"يتم اللجوء إلى تصميم المطبخ المفتوح في المساحات الصغيرة أو في الوحدات السكنية الحديثة لتعزيز الشعور بالاتساع وربط منطقة الطبخ بغرفة المعيشة. يتطلب هذا التصميم اختيار أجهزة منزلية ذات مستويات ضجيج منخفضة وتركيب أنظمة شفط قوية لمنع انتقال الروائح والدهون إلى باقي أجزاء المنزل."}}]}]}</script>
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="brand-row">
+        <strong>مساعد</strong>
+        <div>
+          <a href="https://github.com/musaaedCO/sfhh-design-mtabkh" target="_blank" rel="noopener noreferrer">المستودع على GitHub</a>
+           · <a href="https://github-wiki-see.page/m/musaaedCO/msaad/wiki/sfhh-design-mtabkh" target="_blank" rel="noopener noreferrer">الموسوعة (Wiki)</a>
+        </div>
+      </div>
+      <h1>دليل تصميم المطابخ: المعايير الهندسية والوظيفية</h1>
+      <p class="lead">تعتبر صفحة تصميم المطابخ المرجع الفني الأساسي لتخطيط وتنسيق المساحات الوظيفية، حيث تدمج بين التوزيع الهندسي المريح، اختيار المواد المقاومة للعوامل البيئية، وت</p>
+      <div class="cta-row"><a class="btn btn-primary" href="https://musaaed.com/ae/kitchen-design-installation/" target="_blank" rel="noopener noreferrer">زيارة الموقع الرسمي</a></div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container layout">
+      <article class="card">
+        <p>تعتبر صفحة تصميم المطابخ المرجع الفني الأساسي لتخطيط وتنسيق المساحات الوظيفية، حيث تدمج بين التوزيع الهندسي المريح، اختيار المواد المقاومة للعوامل البيئية، وتحقيق التناغم البصري مع نمط البناء. يعتمد التصميم الناجح على ربط مثلث الحركة (الموقد، حوض الغسيل، الثلاجة) بأبعاد قياسية تضمن انسيابية العمل وسلامة الاستخدام اليومي وفقاً للمعايير المعمارية العالمية والمحلية.</p>
+<h2>التخطيط الهندسي وتوزيع مثلث الحركة</h2>
+<p>التخطيط الهندسي للمطبخ يبدأ بتحديد «مثلث العمل» الذي يربط بين نقاط النشاط الرئيسية لتقليل المسافات غير الضرورية أثناء التحضير. يتم تصميم المسارات بناءً على المساحة المتاحة، سواء كانت بنظام الخط الواحد، أو شكل حرف (L)، أو نظام الجزيرة المركزية، مع مراعاة خلو المسارات من العوائق لضمان سلامة الحركة داخل المطبخ.</p>
+<p>تؤثر طبيعة البناء في المنطقة على اختيار التخطيط؛ ففي الشقق ذات المساحات المحدودة يُفضل الاعتماد على الحلول الرأسية في التخزين، بينما في الفلل والوحدات السكنية الواسعة، يُنصح بتصميم مناطق تحضير منفصلة لضمان توزيع أحمال العمل بشكل مريح.</p>
+<h2>العوامل المؤثرة على اختيار المواد والمواصفات</h2>
+<p>يعتمد اختيار المواد في المطبخ على مقاومتها للحرارة والرطوبة المرتفعة، خاصة في المناخ الإقليمي الذي يتطلب مواصفات دقيقة لضمان عمر افتراضي أطول للأثاث والأسطح. تساهم جودة المفصلات، ونوعية الرخام أو الأسطح الصناعية (مثل الكوارتز)، وكفاءة نظام التهوية في تقليل تكاليف الصيانة المستقبلية.</p>
+<div class="table-wrap"><table><thead><tr><th>عامل التصميم</th><th>التأثير على الاستخدام</th><th>معايير الجودة</th></tr></thead><tbody>
+<tr><td>أسطح العمل</td><td>مقاومة الخدش والحرارة</td><td>الكوارتز أو السيراميك البورسلاني</td></tr>
+<tr><td>خزائن التخزين</td><td>سعة التحميل والسهولة</td><td>الخشب المعالج ضد الرطوبة والمفصلات الهيدروليكية</td></tr>
+<tr><td>الإضاءة</td><td>كفاءة الرؤية في مناطق العمل</td><td>إضاءة LED مخفية أسفل الخزائن العلوية</td></tr>
+<tr><td>التهوية</td><td>التخلص من الدهون والروائح</td><td>شفاطات ذات قدرة سحب عالية (CFM)</td></tr>
+</tbody></table></div>
+<h2>خطوات تنفيذ وتصميم المطابخ الاحترافية</h2>
+<ul>
+<li><strong>رفع المقاسات:</strong> قياس أبعاد الغرفة بدقة، وتحديد مواقع نقاط المياه، ومخارج الكهرباء، ومسارات تمديدات الغاز.</li>
+<li><strong>توزيع المناطق:</strong> تقسيم المطبخ إلى مناطق وظيفية (تخزين، غسيل، تحضير، طبخ) لضمان عدم تداخل الحركة.</li>
+<li><strong>تحديد الهيكل:</strong> اختيار نمط الخزائن والأرفف بناءً على الاحتياجات التخزينية المحددة ونوعية الأجهزة المنزلية المستخدمة.</li>
+<li><strong>التجهيز الفني:</strong> تنفيذ التمديدات اللازمة قبل التركيب النهائي لضمان عدم وجود تسريبات أو ضغط زائد على نقاط الكهرباء.</li>
+<li><strong>التركيب والتشطيب:</strong> تثبيت الوحدات ومطابقة المقاسات لضمان إغلاق الفراغات الجانبية بما يتناسب مع هندسة الغرفة.</li>
+</ul>
+<p>يمكن الاطلاع على تفاصيل إضافية حول التجهيزات الميدانية من خلال <a href="https://musaaed.com/ae/kitchen-design-installation/" target="_blank" rel="noopener noreferrer">خدمات تصميم وتركيب المطابخ</a>.</p>
+<h2>التحديات المحلية والأخطاء الشائعة في التصميم</h2>
+<p>تتمثل التحديات المحلية في إدارة التغيرات الحرارية والرطوبة الناتجة عن اختلاف درجات الحرارة بين الداخل والخارج، مما يؤدي أحياناً إلى تمدد أو تأثر المواد الخشبية غير المعالجة. الخطأ الأكثر شيوعاً هو إهمال مسافة «المنطقة العازلة» بين الموقد والمغسلة، مما يقلل من كفاءة العمل ويزيد من مخاطر الحوادث داخل المطبخ.</p>
+<p>المعالجة المهنية تتطلب استخدام مواد مقاومة للرطوبة العالية في المناطق الساحلية، والتأكد من وجود فواصل تمدد في الأسطح الحجرية، وضمان توفر تهوية ميكانيكية قوية تتناسب مع حجم المطبخ لمنع تراكم الأبخرة التي قد تؤثر على الأجهزة الكهربائية بمرور الوقت.</p>
+<h2>الأسئلة الشائعة حول تصميم المطابخ</h2>
+<h3>ما هو العرض المثالي للممرات داخل المطبخ؟</h3>
+<p>العرض المثالي للممرات داخل المطبخ يتراوح بين 100 إلى 120 سنتيمتراً لضمان حرية الحركة لشخص واحد أو شخصين في آن واحد. يقلل هذا العرض من احتمالية التصادم أثناء العمل ويسمح بفتح أبواب الخزائن والأجهزة المنزلية (مثل غسالة الأطباق أو الفرن) دون إعاقة مسار الحركة الرئيسي.</p>
+<h3>كيف يمكن اختيار نوع أسطح العمل المناسبة؟</h3>
+<p>تُختار أسطح العمل بناءً على وتيرة الاستخدام والميزانية؛ فالكوارتز يعد الخيار الأكثر توازناً لقدرته العالية على مقاومة البقع والخدوش والحرارة. تتطلب الأسطح الطبيعية مثل الرخام صيانة دورية لمنع امتصاص السوائل، بينما توفر الأسطح الصناعية خيارات ألوان متنوعة ومقاومة ممتازة للعوامل الكيميائية اليومية.</p>
+<h3>هل يؤثر نظام الإضاءة على كفاءة المطبخ؟</h3>
+<p>تؤثر الإضاءة بشكل مباشر على كفاءة المطبخ من خلال إزالة الظلال المزعجة في مناطق العمل. يفضل الاعتماد على إضاءة موجهة (Task Lighting) أسفل الوحدات العلوية، بالإضافة إلى إضاءة عامة سقفية موزعة بانتظام لضمان تغطية كاملة للمساحات، مما يعزز السلامة عند التعامل مع الأدوات الحادة أو الأجهزة الساخنة.</p>
+<h3>متى يجب اللجوء إلى تصميم المطبخ المفتوح؟</h3>
+<p>يتم اللجوء إلى تصميم المطبخ المفتوح في المساحات الصغيرة أو في الوحدات السكنية الحديثة لتعزيز الشعور بالاتساع وربط منطقة الطبخ بغرفة المعيشة. يتطلب هذا التصميم اختيار أجهزة منزلية ذات مستويات ضجيج منخفضة وتركيب أنظمة شفط قوية لمنع انتقال الروائح والدهون إلى باقي أجزاء المنزل.</p>
+      </article>
+
+      <aside class="sidebar">
+        <div class="side-box"><nav class="toc" aria-label="محتويات الصفحة">
+          <div class="toc-title">محتويات الدليل</div>
+          <ul><li>التخطيط الهندسي وتوزيع مثلث الحركة</li><li>العوامل المؤثرة على اختيار المواد والمواصفات</li><li>خطوات تنفيذ وتصميم المطابخ الاحترافية</li><li>التحديات المحلية والأخطاء الشائعة في التصميم</li><li>الأسئلة الشائعة حول تصميم المطابخ</li></ul>
+        </nav></div>
+        <div class="side-box hub-links">
+          <div class="toc-title">روابط سريعة</div>
+          <a href="https://musaaed.com/ae/kitchen-design-installation/" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a>
+          <a href="https://github.com/musaaedCO/sfhh-design-mtabkh" target="_blank" rel="noopener noreferrer">صفحة المستودع</a>
+          <a href="https://github-wiki-see.page/m/musaaedCO/msaad/wiki/sfhh-design-mtabkh" target="_blank" rel="noopener noreferrer">الموسوعة والأسئلة الشائعة</a>
+        </div>
+        
+      </aside>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      مساعد · صفحة تصميم المطابخ
+    </div>
+  </footer>
+  
+</body>
+</html>
