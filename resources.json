@@ -1,0 +1,37 @@
+{
+  "topic": "صفحة تصميم المطابخ",
+  "slug": "sfhh-design-mtabkh",
+  "topics": [
+    "saudi-arabia",
+    "dubai",
+    "arabic",
+    "plumbing",
+    "rtl",
+    "static-site",
+    "hvac",
+    "ac-maintenance",
+    "kitchen-design",
+    "home-services",
+    "maintenance-checklist",
+    "pest-control",
+    "riyadh",
+    "water-calculator",
+    "github-pages"
+  ],
+  "sections": [
+    "دليل تصميم المطابخ: المعايير الهندسية والوظيفية",
+    "التخطيط الهندسي وتوزيع مثلث الحركة",
+    "العوامل المؤثرة على اختيار المواد والمواصفات",
+    "خطوات تنفيذ وتصميم المطابخ الاحترافية",
+    "التحديات المحلية والأخطاء الشائعة في التصميم",
+    "الأسئلة الشائعة حول تصميم المطابخ",
+    "ما هو العرض المثالي للممرات داخل المطبخ؟",
+    "كيف يمكن اختيار نوع أسطح العمل المناسبة؟"
+  ],
+  "referenceUrl": "https://musaaed.com/ae/kitchen-design-installation/",
+  "files": [
+    "README.md",
+    "CHECKLIST.md",
+    "resources.json"
+  ]
+}
