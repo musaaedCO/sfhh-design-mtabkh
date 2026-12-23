@@ -1,0 +1,1 @@
+**دليل تصميم المطابخ: المعايير الهندسية والوظيفية** — مساعد · [تصفح الدليل الكامل](https://musaaedco.github.io/sfhh-design-mtabkh/) · [زيارة الموقع الرسمي](https://musaaed.com/ae/kitchen-design-installation/)
